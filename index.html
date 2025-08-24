@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jahnavi - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#links">Links</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <canvas id="particle-canvas"></canvas>
+        <div class="hero-text">
+            <h1>Hi, I'm <span class="gradient-name">Jahnavi</span></h1>
+            <p class="subtitle"><span class="typing"></span></p>
+            <p class="description">Passionate front-end developer crafting beautiful and functional web experiences.</p>
+        </div>
+    </section>
+
+    <section id="about" class="fade-in">
+        <h2>About Me</h2>
+        <div class="about-content">
+             <p>
+                I am a passionate front-end developer currently in my 4th year of B.Tech in Computer Science and Engineering at the Sasi Institute of Technology and Engineering. My goal is to become a skilled software developer, and I have a strong interest in creating intuitive and dynamic user experiences. I enjoy turning complex problems into beautiful, interactive designs.
+            </p>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <h2>Projects</h2>
+        <div class="project-container">
+            <div class="project-card">
+                <h3>Rapid Trace</h3>
+                <p>A full-stack web application using React to provide real-time insights on weather, bike speed, and petrol requirements by integrating multiple APIs.</p>
+                <a href="https://github.com/jahnavi-adabala" class="btn" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Weather Application</h3>
+                <p>A weather forecasting app that delivers 5-day predictions using external APIs, featuring a responsive UI with real-time updates.</p>
+                <a href="https://jahnavi-adabala.github.io/Major-project/" class="btn" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>To-do list using ReactJS</h3>
+                <p>A simple and effective to-do list application built with ReactJS to manage daily tasks.</p>
+                <a href="https://github.com/jahnavi-adabala/Devops-Lab/tree/main/frontend" class="btn" target="_blank">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>Falling Heart Game</h3>
+                <p>An engaging game developed with HTML, CSS, and JavaScript, featuring smooth animations and interactive gameplay.</p>
+                <a href="https://jahnavi-adabala.github.io/Falling-heart/" class="btn" target="_blank">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="links" class="fade-in">
+        <h2>Resume & Links</h2>
+        <div class="links-container">
+            <a href="https://github.com/tej-a192/Rapid-Trace" class="icon-link" target="_blank" aria-label="GitHub">
+                <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub">
+            </a>
+            <a href="http://www.linkedin.com/in/jahnavi-adabala-77b915280" class="icon-link" target="_blank" aria-label="LinkedIn">
+                <img src="https://content.linkedin.com/content/dam/me/business/en-us/amp/brand-site/v2/bg/LI-In-Bug.png" alt="LinkedIn">
+            </a>
+            <a href="https://drive.google.com/file/d/1vhEbQCc66D3tyWhh1KFBlZhWe8wz2hAL/view?usp=sharing" class="icon-link" target="_blank" aria-label="Resume">
+                <img src="https://ssl.gstatic.com/images/branding/product/2x/drive_48dp.png" alt="Resume">
+            </a>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <h2>Contact</h2>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

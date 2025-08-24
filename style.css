@@ -1,0 +1,243 @@
+/* General Body Styles */
+body {
+    background-color: #0f0f1a;
+    color: #e0e0e0;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+#navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: rgba(15, 15, 26, 0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+#navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#navbar li {
+    display: inline;
+}
+
+#navbar a {
+    display: inline-block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #e0e0e0;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+#navbar a:hover {
+    color: #8a74f9;
+    transform: translateY(-3px);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(to right, #0f0f1a, #1a1a2e);
+    overflow: hidden;
+}
+
+#particle-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-text {
+    z-index: 2;
+    animation: fade-in-down 1s ease-out;
+}
+
+.hero-text h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin: 0;
+    color: #ffffff;
+}
+
+.gradient-name {
+    background: linear-gradient(90deg, #9f78ff, #4ed7e0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-text .subtitle {
+    font-size: 2rem;
+    color: #e0e0e0;
+    margin-top: 10px;
+}
+
+.hero-text .description {
+    font-size: 1.2rem;
+    color: #a0a0a0;
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    max-width: 960px;
+    margin: auto;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: #9f78ff;
+    margin-bottom: 50px;
+}
+
+/* Project Cards */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #1a1a2e;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #2a2a4a;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(159, 120, 255, 0.15);
+}
+
+.project-card h3 {
+    color: #9f78ff;
+    margin-top: 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 22px;
+    background: linear-gradient(90deg, #9f78ff, #4ed7e0);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(159, 120, 255, 0.3);
+}
+
+/* Links Section */
+.links-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.icon-link img {
+    width: 48px;
+    height: 48px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    filter: invert(70%);
+}
+
+.icon-link:hover img {
+    transform: scale(1.2);
+    filter: invert(0%);
+}
+
+/* Contact Section */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 15px;
+    border: 1px solid #2a2a4a;
+    border-radius: 5px;
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-size: 1rem;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+    outline: none;
+    border-color: #9f78ff;
+}
+
+#contact-form button {
+    align-self: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+    .hero-text .subtitle {
+        font-size: 1.5rem;
+    }
+    #navbar ul {
+        display: flex;
+        justify-content: space-around;
+    }
+    #navbar a {
+        padding: 15px 10px;
+    }
+}
+
+/* Animations */
+@keyframes fade-in-down {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
